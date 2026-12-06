@@ -35,6 +35,120 @@
         {
           "Type": "InMainboard",
           "Cards": ["Urza's Mine"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Power Plant"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Tower"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Mysidian Elder"]
+        }
+      ]
+    },
+    {
+      "Name": "Ephemerate Tron",
+      "IncludeColorInName": false,
+      "Conditions": [
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Mine"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Power Plant"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Tower"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Mysidian Elder"]
+        },
+        {
+          "Type": "OneOrMoreInMainboard",
+          "Cards": ["Mnemonic Wall", "Archaeomancer", "Ardent Elementalist"]
+        }
+      ]
+    },
+    {
+      "Name": "Pinger Tron",
+      "IncludeColorInName": false,
+      "Conditions": [
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Mine"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Power Plant"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Tower"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Mysidian Elder"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Ghostly Flicker"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Mnemonic Wall"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Archaeomancer"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Ardent Elementalist"]
+        }
+      ]
+    },
+    {
+      "Name": "Ephemerate Tron",
+      "IncludeColorInName": false,
+      "Conditions": [
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Mine"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Power Plant"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Urza's Tower"]
+        },
+        {
+          "Type": "InMainboard",
+          "Cards": ["Mysidian Elder"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Ghostly Flicker"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Mnemonic Wall"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Archaeomancer"]
+        },
+        {
+          "Type": "DoesNotContainMainboard",
+          "Cards": ["Ardent Elementalist"]
         }
       ]
     }

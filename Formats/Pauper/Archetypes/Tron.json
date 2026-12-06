@@ -4,7 +4,7 @@
     "Conditions": [
         {
             "Type": "InMainboard",
-            "Cards": ["Urza's Tower"]
+            "Cards": ["Urza's Mine"]
         },
         {
             "Type": "InMainboard",
@@ -15,11 +15,11 @@
             "Cards": ["Urza's Tower"]
         },
         {
-            "Type": "DoesNotContain",
+            "Type": "DoesNotContainMainboard",
             "Cards": ["Ephemerate"]
         },
         {
-            "Type": "DoesNotContain",
+            "Type": "DoesNotContainMainboard",
             "Cards": ["Ghostly Flicker"]
         }
     ],
@@ -30,6 +30,24 @@
             "Conditions": [
                 {
                     "Type": "InMainboard",
+                    "Cards": ["Myr Retriever"]
+                }
+            ]
+        },
+        {
+            "Name": "Monster Tron",
+            "IncludeColorInName": false,
+            "Conditions": [
+                {
+                    "Type": "InMainboard",
+                    "Cards": ["Bramble Wurm"]
+                },
+                {
+                    "Type": "OneOrMoreInMainboard",
+                    "Cards": ["Maelstrom Colossus", "Boulderbranch Golem", "Pinnacle Kill-Ship", "Ulamog's Crusher", "Nyxborn Hydra", "Writhing Chrysalis"]
+                },
+                {
+                    "Type": "DoesNotContainMainboard",
                     "Cards": ["Myr Retriever"]
                 }
             ]
